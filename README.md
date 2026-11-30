@@ -1,0 +1,24 @@
+# aoc2026
+my solutions for advent of code 2026 puzzles in python (3.14.7 because that's the version i just so happened to have installed)
+
+## running
+have your input in i.txt (or test input in ti.txt)
+
+`python X.py` or `python X.py test` where X is the day number
+
+## time taken
+
+| day | part 1   | part 2   |
+|-----|----------|----------|
+| 1   |          |          |
+| 2   |          |          |
+| 3   |          |          |
+| 4   |          |          |
+| 5   |          |          |
+| 6   |          |          |
+| 7   |          |          |
+| 8   |          |          |
+| 9   |          |          |
+| 10  |          |          |
+| 11  |          |          |
+| 12  |          |          |
