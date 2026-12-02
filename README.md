@@ -11,7 +11,7 @@ have your input in i.txt (or test input in ti.txt)
 | day | part 1   | part 2   | note |
 |-----|----------|----------|------|
 | 1   | 01:07:28 | 01:18:43 | missed my alarm :( |
-| 2   |          |          | |
+| 2   | 00:12:49 | 00:32:24 | didn't miss my alarm :) |
 | 3   |          |          | |
 | 4   |          |          | |
 | 5   |          |          | |
