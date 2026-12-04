@@ -13,7 +13,7 @@ have your input in i.txt (or test input in ti.txt)
 | 1   | 01:07:28 | 01:18:43 | missed my alarm :( |
 | 2   | 00:12:49 | 00:32:24 | didn't miss my alarm :) |
 | 3   | 00:06:22 | 00:12:44 | it's not a good solution but it works |
-| 4   |          |          | |
+| 4   | 01:49:46 | 03:21:09 | missed my alarm :( really difficult part 2 |
 | 5   |          |          | |
 | 6   |          |          | |
 | 7   |          |          | |
