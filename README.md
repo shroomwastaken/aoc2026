@@ -14,7 +14,7 @@ have your input in i.txt (or test input in ti.txt)
 | 2   | 00:12:49 | 00:32:24 | didn't miss my alarm :) |
 | 3   | 00:06:22 | 00:12:44 | it's not a good solution but it works |
 | 4   | 01:49:46 | 03:21:09 | missed my alarm :( really difficult part 2 |
-| 5   |          |          | |
+| 5   | 01:28:17 | 01:51:37 | i think i might be illiterate |
 | 6   |          |          | |
 | 7   |          |          | |
 | 8   |          |          | |
