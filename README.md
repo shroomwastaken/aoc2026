@@ -15,10 +15,16 @@ have your input in i.txt (or test input in ti.txt)
 | 3   | 00:06:22 | 00:12:44 | it's not a good solution but it works |
 | 4   | 01:49:46 | 03:21:09 | missed my alarm :( really difficult part 2 |
 | 5   | 01:28:17 | 01:51:37 | i think i might be illiterate |
-| 6   |          |          | |
+| 6   | 01:03:54 | 03:49:48 | insane difficulty spike |
 | 7   |          |          | |
 | 8   |          |          | |
 | 9   |          |          | |
 | 10  |          |          | |
 | 11  |          |          | |
 | 12  |          |          | |
+
+## additional notes
+
+### day 6
+part 2 solved using graphviz ('neato' layout engine) to visualize the grid and manually find the coordinates of the vertices
+and the transformation that was applied to them
