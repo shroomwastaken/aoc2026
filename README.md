@@ -16,7 +16,7 @@ have your input in i.txt (or test input in ti.txt)
 | 4   | 01:49:46 | 03:21:09 | missed my alarm :( really difficult part 2 |
 | 5   | 01:28:17 | 01:51:37 | i think i might be illiterate |
 | 6   | 01:03:54 | 03:49:48 | insane difficulty spike |
-| 7   |          |          | |
+| 7   | 03:57:23 | 15:36:42 | yay matrix equations |
 | 8   |          |          | |
 | 9   |          |          | |
 | 10  |          |          | |
@@ -28,3 +28,8 @@ have your input in i.txt (or test input in ti.txt)
 ### day 6
 part 2 solved using graphviz ('neato' layout engine) to visualize the grid and manually find the coordinates of the vertices
 and the transformation that was applied to them
+
+### day 7
+part 2 solved using z3 (first time ever using it, love that the python bindings are very easy to use)
+
+i didn't want to code a matrix equation solver again after last year's experience
