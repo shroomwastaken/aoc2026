@@ -17,7 +17,7 @@ have your input in i.txt (or test input in ti.txt)
 | 5   | 01:28:17 | 01:51:37 | i think i might be illiterate |
 | 6   | 01:03:54 | 03:49:48 | insane difficulty spike |
 | 7   | 03:57:23 | 15:36:42 | yay matrix equations |
-| 8   |          |          | |
+| 8   | 03:15:10 | 04:37:30 | missed alarm, cool part 2 solution |
 | 9   |          |          | |
 | 10  |          |          | |
 | 11  |          |          | |
