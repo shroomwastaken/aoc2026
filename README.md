@@ -18,7 +18,7 @@ have your input in i.txt (or test input in ti.txt)
 | 6   | 01:03:54 | 03:49:48 | insane difficulty spike |
 | 7   | 03:57:23 | 15:36:42 | yay matrix equations |
 | 8   | 03:15:10 | 04:37:30 | missed alarm, cool part 2 solution |
-| 9   | 03:19:39 |          | |
+| 9   | 03:19:39 | -------- | gave up on part 2 for now :( |
 | 10  |          |          | |
 | 11  |          |          | |
 | 12  |          |          | |
@@ -33,3 +33,9 @@ and the transformation that was applied to them
 part 2 solved using z3 (first time ever using it, love that the python bindings are very easy to use)
 
 i didn't want to code a matrix equation solver again after last year's experience
+
+### day 9
+i technically had a working solution for part 2 but it would take ages to run and im not about to wait around that long
+
+will come back to this one after all the others but i'm honestly not sure if i can solve it properly myself
+even after reading about other people's solutions on reddit
