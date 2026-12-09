@@ -20,15 +20,9 @@ def part1(data) -> int:
 	# solve part 1
 	m = deepcopy(data)
 	h, w = len(m), len(m[0])
-	#m[0][0] = 'F'
-	#m[0][w-1] = '7'
-	#m[h-1][w-1] = 'J'
-	#m[h-1][0] = 'L'
-	prev, cur = 0, 1
 
-	print_map(m)
-
-	while prev != cur:
+	added = 123467890
+	while added != 0:
 		added = 0
 		for row in range(h):
 			for col in range(w):
@@ -38,7 +32,6 @@ def part1(data) -> int:
 				c_down  = False if row == h-1 else up(m[row+1][col])
 				c_left  = False if col == 0   else right(m[row][col-1])
 				c_right = False if col == w-1 else left(m[row][col+1])
-				# if (row == 0 and col == 1): print(c_up, c_down, c_left, c_right)
 				conns = sum([c_up, c_down, c_left, c_right])
 				if conns > 2: continue
 				if conns < 2:
@@ -55,11 +48,6 @@ def part1(data) -> int:
 				elif c_down and c_right: m[row][col] = 'F'
 				elif c_left and c_right: m[row][col] = '-'
 				added += 1
-		prev = cur
-		cur = added
-
-	print('\n\n')
-	print_map(m)
 
 	for row in range(h):
 		for col in range(w):
