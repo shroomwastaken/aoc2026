@@ -19,7 +19,7 @@ have your input in i.txt (or test input in ti.txt)
 | 7   | 03:57:23 | 15:36:42 | yay matrix equations |
 | 8   | 03:15:10 | 04:37:30 | missed alarm, cool part 2 solution |
 | 9   | 03:19:39 | -------- | gave up on part 2 for now :( |
-| 10  |          |          | |
+| 10  | 03:03:14 | 06:55:18 | new algorithm acquired |
 | 11  |          |          | |
 | 12  |          |          | |
 
@@ -39,3 +39,9 @@ i technically had a working solution for part 2 but it would take ages to run an
 
 will come back to this one after all the others but i'm honestly not sure if i can solve it properly myself
 even after reading about other people's solutions on reddit
+
+### day 10
+for part 2 i initially used bfs (a solution which used up all of my available ram and then died)
+
+then i went and read a hint on the aoc subreddit (https://www.reddit.com/r/adventofcode/s/CuJjBhAgiv) and switched the algo to a*
+(i knew it existed but had to google to learn what it actually did)
