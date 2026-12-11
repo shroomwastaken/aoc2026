@@ -20,7 +20,7 @@ have your input in i.txt (or test input in ti.txt)
 | 8   | 03:15:10 | 04:37:30 | missed alarm, cool part 2 solution |
 | 9   | 03:19:39 | -------- | gave up on part 2 for now :( |
 | 10  | 03:03:14 | 06:55:18 | new algorithm acquired |
-| 11  |          |          | |
+| 11  | 00:45:46 | 11:06:44 | shoulda downloaded more ram |
 | 12  |          |          | |
 
 ## additional notes
@@ -44,4 +44,7 @@ even after reading about other people's solutions on reddit
 for part 2 i initially used bfs (a solution which used up all of my available ram and then died)
 
 then i went and read a hint on the aoc subreddit (https://www.reddit.com/r/adventofcode/s/CuJjBhAgiv) and switched the algo to a*
+
+### day 11
+part 2 solution logic taken from the subreddit
 (i knew it existed but had to google to learn what it actually did)
